@@ -19,7 +19,7 @@ Media that I've engaged with (saying consumed feels a bit icky).
 
 ## Listening
 
-[Last.fm](https://elly.to/lastfm)
+[ListenBrainz](https://elly.to/listenbrainz)
 [ReviewDB](https://elly.to/reviewdb)
 
 ## Reading
