@@ -32,9 +32,10 @@
 		"lint:css:fix": "stylelint \"src/input/css/**/*.css\" --fix",
 		"lint:js": "eslint src/input/js/",
 		"lint:js:fix": "eslint src/input/js/ --fix",
+		"wrangler": "wrangler pages dev",
 		"postbuild": "webmention _site/feed.atom --limit 10 --send"
 	},
-	"packageManager": "pnpm@12.15.0",
+	"packageManager": "pnpm@12.26.0",
 	"dependencies": {
 		"@11ty/eleventy": "^3.1.7",
 		"@11ty/is-land": "^5.0.1",

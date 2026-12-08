@@ -14,7 +14,7 @@
 		<!-- Include scripts here. Concatenate & minify for performance: https://developers.google.com/speed/docs/insights/MinifyResources -->
 		{%- rollup "src/input/js/main.js" | url -%}
 		{%- if page.url === "/" -%}
-			{%- rollup "src/input/js/lastfm.js" | url -%}
+			{%- rollup "src/input/js/listenbrainz.js" | url -%}
 		{%- endif -%}
 		{%- if page.url === "/garden/" -%}
 			{%- rollup "src/input/js/garden-filters.js" | url -%}
